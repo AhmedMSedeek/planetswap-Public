@@ -1,0 +1,32 @@
+CALL_METHOD Address("${account}") "lock_fee" Decimal("100");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${test_token3}") Decimal("200");
+TAKE_FROM_WORKTOP Address("${test_token3}") Decimal("200") Bucket("token_bucket");
+
+CALL_METHOD Address("${account}") "create_proof_of_non_fungibles" Address("${lp_badge}") Array<NonFungibleLocalId>(NonFungibleLocalId("${lp_badge_id}"));
+POP_FROM_AUTH_ZONE Proof("lp_badge_proof");
+CALL_METHOD Address("${account}") "create_proof_of_non_fungibles" Address("${pool_manager}") Array<NonFungibleLocalId>(NonFungibleLocalId("${pool_manager_badge_id}"));
+
+# CALL_METHOD         # Add Liquidity Token, Normal fullrange pool
+#     Address("${component}")
+#     "add_liquidity_token"
+#         Tuple
+#         (
+#             Tuple(Bucket("token_bucket"), None),
+#             None,
+#             # Some(Proof("lp_badge_proof"))
+#             None
+#         );
+
+CALL_METHOD         # Add Liquidity Token, Index pool
+    Address("${component}")
+    "add_liquidity_token"
+        Tuple
+        (
+            Tuple(Bucket("token_bucket"), Some(Decimal("0.333333333333333334"))),
+            # Some(Address("${test_token3}")),
+            None,
+            Some(Proof("lp_badge_proof"))
+        );
+        
+CALL_METHOD Address("${account}") "deposit_batch" Expression("ENTIRE_WORKTOP");

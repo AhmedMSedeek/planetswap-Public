@@ -1,0 +1,178 @@
+pub fn add_custom_liquidity(&mut self, liquidity: Bucket) {
+            // finding a part for the passed token
+            let mut index = self.get_token_part_index(liquidity.resource_address());
+
+            if index == None {
+                let new_part: PoolPart = PoolPart {
+                    part_type: "liquidity".to_string(),
+                    vault: Vault::new(liquidity.resource_address())
+                };
+                self.parts.push(new_part);
+                index = self.get_token_part_index(liquidity.resource_address());
+            }
+
+            let part = &mut self.parts[index.unwrap()];
+            part.vault.put(liquidity);
+        }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            // let length = inputs.len();
+            // for _x in 0..length {
+            //     let input = inputs.remove(0);
+            //     let vault = Vault::with_bucket(input.bucket);
+            //     let part = PoolPart {
+            //         vault: vault
+            //     };
+            //     component.parts.push(part);
+            // };
+
+            // let bucket1 = initial_tokens.remove(0);
+            // let bucket2 = initial_tokens.remove(0);
+            // let vault1 = Vault::with_bucket(bucket1);
+            // let vault2 = Vault::with_bucket(bucket2);
+            // info!("Numbers: {:?}", vault1);
+            // // component.vaults.push(vault1);
+            // // component.vaults.push(vault2);
+
+
+            // // let bucket2 = initial_tokens[1];
+            // // let vault2 = Vault::with_bucket(bucket2);
+            // // component.vaults.push(vault2);
+        
+
+        pub fn swapa(&mut self, mut input_tokens: Vec<(String, Bucket)>, mut required_tokens: Vec<(ResourceAddress, Decimal)>) -> Vec<Bucket> {
+            // for (_i, x) in input_tokens.iter_mut().enumerate() {
+            //     if x.0 == "swap" {
+            //         self.internal_swap(x.1, required_tokens);
+            //     }
+            // }
+            let mut total_percentage = dec!(0);
+            for x in 0..required_tokens.len() {
+                total_percentage += required_tokens[x].1;
+            }
+            assert!(total_percentage == dec!(1), "total required percentages must equal to 1");
+
+            let mut return_buckets: Vec<Bucket> = Vec::new();
+            let mut fee_buckets: Vec<Bucket> = Vec::new();
+            
+            let mut tokens_after_fees = self.deduct_feesa(input_tokens);
+            input_tokens = tokens_after_fees.0;
+            fee_buckets.append(&mut tokens_after_fees.1);
+
+            for x in 0..input_tokens.len() {
+                if input_tokens[x].0 == "swap" {
+                    let swap_tokens = input_tokens.remove(x);
+                    let mut return_values = self.internal_swap(swap_tokens, required_tokens);
+                    return_buckets.append(&mut return_values.0);
+                    required_tokens = return_values.1;
+                }
+            }
+            while fee_buckets.len() > 0 {
+                info!("depositing all deducted fees");
+                self.collect_fee(fee_buckets.remove(0));
+            }
+            for x in 0..return_buckets.len() {
+                info!("returning bucket containing {} {}", return_buckets[x].amount(), return_buckets[x].resource_address())
+            }
+
+            return return_buckets;
+
+            
+            // let tokens_to_swap_index = input_tokens
+            // .iter()
+            // .position(|x| x.0 == "swap");
+            // assert!(tokens_to_swap_index != None, "swap bucket is missing!");
+            // let mut swap_tokens = input_tokens.remove(tokens_to_swap_index.unwrap());
+            
+        }
+        fn internal_swap(&mut self, mut swap_tokens: (String, Bucket), required_tokens: Vec<(ResourceAddress, Decimal)>) ->
+            (
+                Vec<Bucket>,    // return_buckets to return to user
+                Vec<(ResourceAddress, Decimal)>     // required_tokens
+            ) {
+            let mut return_buckets: Vec<Bucket> = Vec::new();
+
+            let swap_tokens_original_amount = swap_tokens.1.amount();
+            // let mut net_swap_tokens_amount = swap_tokens_amount;
+            // percentage fees
+            //let mut fee_index = None;
+            
+            for x in 0..required_tokens.len() {
+                let mut provided_tokens_part_option : Option<&mut PoolPart> = None;
+                let mut target_tokens_part_option : Option<&mut PoolPart> = None;
+                for (_i, y) in self.parts.iter_mut().enumerate() {
+                    if y.part_type == "liquidity" && y.vault.resource_address() == swap_tokens.1.resource_address() {
+                        provided_tokens_part_option = Some(y);
+                    }
+                    else if y.part_type == "liquidity" && y.vault.resource_address() == required_tokens[x].0 {
+                        target_tokens_part_option = Some(y);
+                    }
+                }
+                assert!(provided_tokens_part_option != None, "incorrect provided token!");
+                assert!(target_tokens_part_option != None, "incorrect target token!");
+                let provided_tokens_part = provided_tokens_part_option.unwrap();
+                let target_tokens_part = target_tokens_part_option.unwrap();
+
+
+                let required_percentage = required_tokens[x].1;
+                info!("required percentage {} of token {}", required_percentage, target_tokens_part.vault.resource_address());
+                
+                let input_amount = swap_tokens_original_amount * required_percentage;
+                info!("net swap amount {} of token {}", input_amount, swap_tokens.1.resource_address());
+
+                info!("current balances are {} of token {} and {} of token {}", provided_tokens_part.vault.amount(), provided_tokens_part.vault.resource_address(), target_tokens_part.vault.amount(), target_tokens_part.vault.resource_address());
+                let current_product = provided_tokens_part.vault.amount() * target_tokens_part.vault.amount();
+                info!("current product: {}", current_product);
+                
+                let provided_token_pool_new_amount = provided_tokens_part.vault.amount() + input_amount;
+                info!("provided token pool new amount: {}", provided_token_pool_new_amount);
+                let target_token_pool_new_amount = current_product / provided_token_pool_new_amount;
+                info!("target token pool new amount: {}", target_token_pool_new_amount);
+                let target_return_amount = target_tokens_part.vault.amount() - target_token_pool_new_amount;
+                info!("target return amount: {}", target_return_amount);
+                provided_tokens_part.vault.put(swap_tokens.1.take(input_amount));
+                return_buckets.push(target_tokens_part.vault.take(target_return_amount));
+            }
+            return_buckets.push(swap_tokens.1);
+            return (return_buckets, required_tokens);
+        }
+        fn deduct_feesa(&mut self, mut input_tokens: Vec<(String, Bucket)>) -> 
+        (
+            Vec<(String, Bucket)>,  // remaining input tokens
+            Vec<Bucket>             // fees to collect later
+        ) {
+            let mut fee_buckets: Vec<Bucket> = Vec::new();
+            for x in 0..self.fee_rules.len() {
+                //let mut fee_amount = dec!(0);
+                if self.fee_rules[x].rule_type == "percentage" {
+                    for y in 0..input_tokens.len() {
+                        if input_tokens[y].0 == "swap" {
+                            let swap_tokens_amount = input_tokens[y].1.amount();
+                            let fee_amount = swap_tokens_amount * self.fee_rules[x].value;
+                            //let net_swap_tokens_amount = swap_tokens_amount - fee_amount;
+                            info!("deducting fee of {} {}", fee_amount, input_tokens[y].1.resource_address());
+                            let fee_bucket = input_tokens[y].1.take(fee_amount);
+                            fee_buckets.push(fee_bucket);
+                            info!("remaining amount {} {}", input_tokens[y].1.amount(), input_tokens[y].1.resource_address());
+                        }
+                    }
+                }
+                // else if x.rule_type == "fixed" {
+                //     fee_amount = x.value;
+                // }
+            }
+            return (input_tokens, fee_buckets);
+        }
+        

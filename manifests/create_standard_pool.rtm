@@ -1,0 +1,28 @@
+CALL_METHOD Address("${account}") "lock_fee" Decimal("100");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${xrd}") Decimal("100");
+TAKE_FROM_WORKTOP Address("${xrd}") Decimal("100") Bucket("xrd_bucket");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${test_token}") Decimal("1000");
+TAKE_FROM_WORKTOP Address("${test_token}") Decimal("100") Bucket("test_token_bucket");
+
+CALL_FUNCTION
+    Address("${package}")
+    "FullRangePool"
+    "new"
+        Tuple
+        (
+            "new_pool",          # pool_name
+            Array<Bucket>(Bucket("xrd_bucket"), Bucket("test_token_bucket")),      # initial_liquidity
+            Enum<0u8>(),           # PoolType, FullRange
+            Enum<1u8>(),             # PoolLiquidityType, Public
+            Array<Enum>                 # rules
+            (
+                # "FeeRule", "Percentage", "AddToLiquidity"
+                Enum<0u8>(Tuple(Enum<0u8>(), Decimal("0.001"), None, Enum<0u8>()))
+            )
+        );
+CALL_METHOD Address("${account}") "deposit_batch" Expression("ENTIRE_WORKTOP");
+
+
+

@@ -1,0 +1,82 @@
+CALL_METHOD Address("account_rdx16x0j9l3a56hazzuhyze4puvl97x9xtp24xj90d6jmys72l335r58fc") "withdraw" Address("resource_rdx1tknxxxxxxxxxradxrdxxxxxxxxx009923554798xxxxxxxxxradxrd") Decimal("6.581651623294063098");   
+CALL_METHOD Address("account_rdx16x0j9l3a56hazzuhyze4puvl97x9xtp24xj90d6jmys72l335r58fc") "withdraw" Address("resource_rdx1tk05ds783356083zpfdfujjq22tzlfg9xn3jjdzugdfzxjtj5sgt3l") Decimal("0.486722520956790336");
+CALL_METHOD Address("resource_rdx1t559c7lc4tnrckt74x898q9jfhspc4hkg7qcr95un6hz6z6v32mwlc") "withdraw" Address("resource_rdx1t559c7lc4tnrckt74x898q9jfhspc4hkg7qcr95un6hz6z6v32mwlc") Decimal("1");
+CALL_METHOD Address("resource_rdx1t4urrrugxpaj06vsj4uyk7rc5y6s37nkvdm9vwkw30dl3zfwqg4kxe") "withdraw" Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") Decimal("400000");
+CALL_METHOD Address("resource_rdx1thfpq4zxyj9aekct26zr780e8tdl69c4av50vmq2stksv7wetta8gu") "withdraw" Address("resource_rdx1t4urrrugxpaj06vsj4uyk7rc5y6s37nkvdm9vwkw30dl3zfwqg4kxe") Decimal("10");
+CALL_METHOD Address("resource_rdx1t40f9vzlxgt5qc39ta5udln8k7lj0n3ykypfnpqcm0dezf9mh7jze4") "withdraw" Address("resource_rdx1thfpq4zxyj9aekct26zr780e8tdl69c4av50vmq2stksv7wetta8gu") Decimal("20");
+CALL_METHOD Address("resource_rdx1th04fc00f4q3nytt0sg55dcjyu62cs59ug06x86ljj49500snvqfls") "withdraw" Address("resource_rdx1t40f9vzlxgt5qc39ta5udln8k7lj0n3ykypfnpqcm0dezf9mh7jze4") Decimal("1");
+CALL_METHOD Address("resource_rdx1th04fc00f4q3nytt0sg55dcjyu62cs59ug06x86ljj49500snvqfls") "withdraw" Address("resource_rdx1th04fc00f4q3nytt0sg55dcjyu62cs59ug06x86ljj49500snvqfls") Decimal("2");
+CALL_METHOD Address("resource_rdx1thlccvdh8293y9qkayyf3em0ecz2zxvjdmc62zvh2d6y627s57x0y6") "withdraw" Address("resource_rdx1thlccvdh8293y9qkayyf3em0ecz2zxvjdmc62zvh2d6y627s57x0y6") Decimal("0.487868275064130048");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tk4jh2hfynz7cgpqglpqfax7d3xq93pgzhaa77w7hvdf5rtqard9ky") Decimal("0.599658387166712064");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5rfs8q0jsl3jn3vxn8h9r2a4h9kvyrcl5a0ee9g2gq9dmcwt826dl") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1th3syxxhpj0mzsqvf9wed9wtc5t7gt4mudjm6nn22nnsl87z5vlma8") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thvg0u2axuj92kf5dhzjy7f59dagn58yle7xh6jj6fhuxuc3dzlc7v") Decimal("1");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkjwu04wu5efa4z0zvg060yw9pga62z8n7mz40nx7vulrtvtnaf687") Decimal("58.059130661212008047");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t40g48ap652s540kkwkfy2dsucgrzvs8tf5c0cvcnt97cmmxlqc7ns") Decimal("7");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("29.08125");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tht6klwfdez8yu8wlr0tcvd5hwsathlh3eyqsslxp9wun8hqc6jg7p") Decimal("0.500173974015411904");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkd9smzk0aph9wnmr4xl9h5685dvpfa5yy85ecghghqspk24v8tyj7") Decimal("0.487868275064130048");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5muwkqqthsv2w25syfmeef3yul6qc7vs0phulms2hyazf9p863zpq") Decimal("0.017113842096431074");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thunnyrarlduxy0x4j7sedzfvj0cxjf8cgnfcl7xn756txy7xcdqkl") Decimal("100001");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thwqzplv7nfyq5aaf7sc8yhv44ps44ga4k90v3n6zwf5ad3yqycgna") Decimal("0.489028959931116672");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkf9n9msvsfschmz27qfe4ypxvr5ev2t6h8lgp6kg8av72tyxxwchr") Decimal("1");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5hm7lfruj9pae7n0gf75yllmf3ppnw2a4yyd96kla5rms4q9tr5pe") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5aw4hpn9mclq3s96e67kjt843fyqv4pkcxdhgw2r5a3pn6hxnkrje") Decimal("1");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5katsmhdpepeyyux05mpl66hj5a0w8k2r500cgd5u4c706esydc9x") Decimal("8");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thpv6dztl7cedza4edfn3wlh8gha0sc8hlveus7afy8u8zv0lh2el6") Decimal("3");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkmwanknxau3f62kvufsk7sn80gaqhtllz8dasuq2en7nzdfka4t2t") Decimal("0.22229030375504");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1th0fgwwzdl2p8pprvmtch7vfu0t2htruqpshs8p9pf6ncwpua0jgrt") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t4p39fd9n7zr7jpzljdha25axxlhcmtwqwt2a0j2tn9hkrjrn0yfwa") Decimal("0.000080529224545671");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thr8yhwtgnd4can2yardpd8qeh4mxw4fezlltgul6d8ktll29yykqs") Decimal("0.0594");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5rl4f32j0e3yjf9su9xmhjuwgw02nnuus6gqmeh7mhdcpug6dhsns") Decimal("10");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkfzh42zewzquetshv4utvzkrlpjf76ts37v5tg32d075a6snhc8ck") Decimal("8");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thj4t8073p2jkytk3fcr2mc39ehnecq4f9cuknakpy2zyaz63v6mdt") Decimal("10000");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thwkdlmvhd4qryhetr0csadgchlgm3yrw99ytrzzu2e70nluqrn0ha") Decimal("0.471170881307002624");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t43kuw2z2zmlamlrdxmhp2fvuv7q6yvfxmpr9xje2qdkzkswqnquqh") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1th05an3njx6d2wkgv03de0c2tp7gwxj8apdvwsaejemx2jcu27vch4") Decimal("0.487868275064130048");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkwyy9accql4svctz4awsdcerl82483lw8lswdu4m6ayzjgh4wjxyd") Decimal("8");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkmpwe90qpgh3kwtn533rls2g8araze4f79qksu8mkxktswjevds8g") Decimal("1");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1thy9jchqvjvumqweh97e4tcnefeuqmjuy8lsy8xuvy33nv022rkuna") Decimal("893427");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkxxqnkq4ssg4p4782jc5acqgl7akaptqvlnacu76czfl60nt5zrcd") Decimal("0.473080277478853568");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tk6lqefej0uvecnyu5s428gzuvry66k3tjtd4hlsa6t54eh5d3sknf") Decimal("2");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t4zrksrzh7ucny7r57ss99nsrxscqwh8crjn6k22m8e9qyxh8c05pl") Decimal("4408.347227777759674368");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1th8zw0meumt5t60hdaak8xmc5talrpmphjj2htjutsen02pty9zsd9") Decimal("11018220");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t4tcvltyrd94le3azlgeenyrx0zcw3gr3c9ht5tmr22qu7kpg8dnzz") Decimal("6");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t4udhamflguueyajv6adgwf7rntnv56gsa46cqs5gujfzsymk8uwkf") Decimal("0.553462113522360192");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1t5yxksa7f23t3yaapuzpyh953xz5tmcxn2ycc2vm9v9ywurcjngu48") Decimal("0.473080277478853632");
+CALL_METHOD Address("resource_rdx1tkvnqnrukez9nldufuvgl2ehv84gu4qk0wa67j8666zsuvgysh3wla") "withdraw" Address("resource_rdx1tkqadeq6hatwv7cvg46g7e0kseqmltlsh9mp3dzhgvlsvydcrjrrxr") Decimal("0.4902048303266064");
+
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1tknxxxxxxxxxradxrdxxxxxxxxx009923554798xxxxxxxxxradxrd") Decimal("1.132263337700530829");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1tk05ds783356083zpfdfujjq22tzlfg9xn3jjdzugdfzxjtj5sgt3l") Decimal("0.395727607735125568");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1thlccvdh8293y9qkayyf3em0ecz2zxvjdmc62zvh2d6y627s57x0y6") Decimal("0.396659158079372928");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1th3y0tj4zqs7vlrqukwqqstv94snkew9af2lqurvj6cp80hafc86xs") Decimal("0.368853547139406144");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1th7jrjlpfz5dxtpa6v2thsxarqa5mgygcqm8qgm37ntyy6dj7l7dxs") Decimal("1221.545275098184810496");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1tk4jh2hfynz7cgpqglpqfax7d3xq93pgzhaa77w7hvdf5rtqard9ky") Decimal("0.487549617686282304");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1tkjwu04wu5efa4z0zvg060yw9pga62z8n7mz40nx7vulrtvtnaf687") Decimal("50.44749136923979809");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+CALL_METHOD Address("account_rdx16xlwv3rhfcmfys6algajw792vrcsnsx5vn9z4w6q3gx9k2c53k7hrs") "withdraw" Address("resource_rdx1t4qfgjm35dkwdrpzl3d8pc053uw9v4pj5wfek0ffuzsp73evye6wu6") Decimal("2908125");
+
+
+
+
+
+
+
+
+CALL_METHOD Address("account_rdx12yrq2xzyr6n0fjkddhpe802cccvtg6yns90rsgfwy5246yladtc39q") "deposit_batch" Expression("ENTIRE_WORKTOP");

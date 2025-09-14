@@ -1,0 +1,49 @@
+CALL_METHOD Address("${account}") "lock_fee" Decimal("100");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${xrd}") Decimal("10");
+TAKE_FROM_WORKTOP Address("${xrd}") Decimal("10") Bucket("xrd_bucket");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${test_token}") Decimal("10");
+TAKE_FROM_WORKTOP Address("${test_token}") Decimal("10") Bucket("test_token_bucket");
+
+# CALL_METHOD Address("${account}") "withdraw" Address("${test_token2}") Decimal("100");
+# TAKE_FROM_WORKTOP Address("${test_token2}") Decimal("100") Bucket("test_token2_bucket");
+
+# CALL_METHOD Address("${account}") "withdraw" Address("${test_token3}") Decimal("100");
+# TAKE_FROM_WORKTOP Address("${test_token3}") Decimal("100") Bucket("test_token3_bucket");
+
+CALL_METHOD Address("${account}") "create_proof_of_non_fungibles" Address("${lp_badge}") Array<NonFungibleLocalId>(NonFungibleLocalId("${lp_badge_id}"));
+POP_FROM_AUTH_ZONE Proof("lp_badge_proof");
+CALL_METHOD Address("${account}") "create_proof_of_non_fungibles" Address("${pool_member}") Array<NonFungibleLocalId>(NonFungibleLocalId("${pool_member_badge_id}"));
+
+# CALL_METHOD       # Add Liquidity, Normal Pool
+#     Address("${component}")
+#     "add_liquidity"
+#         Tuple
+#         (
+#             Array<Tuple>(       # Liquidity to Add, Normal Pool
+#                 Tuple(Bucket("xrd_bucket"), None),
+#                 Tuple(Bucket("test_token_bucket"), None),
+#                 # Bucket("test_token2_bucket"),
+#                 # Bucket("test_token3_bucket")
+#             ),
+#             # None
+#             Some(Proof("lp_badge_proof"))
+#         );
+
+CALL_METHOD       # Add Liquidity, Index Pool
+    Address("${component}")
+    "add_liquidity"
+        Tuple
+        (
+            Array<Tuple>(       # Liquidity to Add, Index Pool
+                Tuple(Bucket("xrd_bucket"), None),
+                Tuple(Bucket("test_token_bucket"), None),
+                # Bucket("test_token2_bucket"),
+                # Bucket("test_token3_bucket")
+            ),
+            # None
+            Some(Proof("lp_badge_proof"))
+        );
+        
+CALL_METHOD Address("${account}") "deposit_batch" Expression("ENTIRE_WORKTOP");

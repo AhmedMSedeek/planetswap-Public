@@ -1,0 +1,72 @@
+CALL_METHOD Address("${account}") "lock_fee" Decimal("100");
+
+CALL_METHOD Address("${account}") "withdraw" Address("${xrd}") Decimal("10");
+TAKE_FROM_WORKTOP Address("${xrd}") Decimal("10") Bucket("input_bucket");
+
+# CALL_METHOD Address("${account}") "withdraw" Address("${xrd}") Decimal("10");
+# TAKE_FROM_WORKTOP Address("${xrd}") Decimal("10") Bucket("input_bucket2");
+
+# CALL_METHOD Address("${account}") "withdraw" Address("${xrd}") Decimal("10");
+# TAKE_FROM_WORKTOP Address("${xrd}") Decimal("10") Bucket("input_bucket3");
+
+# CALL_METHOD Address("${account}") "withdraw" Address("${test_token2}") Decimal("1");
+# TAKE_FROM_WORKTOP Address("${test_token2}") Decimal("1") Bucket("test_token_bucket2");
+
+CALL_METHOD
+    Address("${component}")
+    "swap"
+        Tuple
+        (
+            Array<Tuple>        # input tokens
+            (
+                Tuple(Enum<0u8>(), Bucket("input_bucket"))       # swap tokens
+                # Tuple(Enum<1u8>(), Bucket("test_token_bucket2"))       # fee tokens
+            ),
+            Tuple               # required output
+            (
+                Address("${test_token}"),
+                # Address("${xrd}"),
+                # Some(Decimal("10"))
+                None
+            )
+        );
+
+# CALL_METHOD
+#     Address("${component}")
+#     "swap"
+#         Tuple
+#         (
+#             Array<Tuple>        # input tokens
+#             (
+#                 Tuple(Enum<0u8>(), Bucket("input_bucket2"))       # swap tokens
+#                 # Tuple(Enum<1u8>(), Bucket("test_token_bucket2"))       # fee tokens
+#             ),
+#             Tuple               # required output
+#             (
+#                 Address("${test_token2}"),
+#                 # Address("${xrd}"),
+#                 # Some(Decimal("10"))
+#                 None
+#             )
+#         );
+
+# CALL_METHOD
+#     Address("${component}")
+#     "swap"
+#         Tuple
+#         (
+#             Array<Tuple>        # input tokens
+#             (
+#                 Tuple(Enum<0u8>(), Bucket("input_bucket3"))       # swap tokens
+#                 # Tuple(Enum<1u8>(), Bucket("test_token_bucket2"))       # fee tokens
+#             ),
+#             Tuple               # required output
+#             (
+#                 Address("resource_sim1th9h8sufmr40lj5gc9mj5n2nfresgg4mz97lv9a2q7qq2pcm5txx4z"),
+#                 # Address("${xrd}"),
+#                 # Some(Decimal("10"))
+#                 None
+#             )
+#         );
+
+CALL_METHOD Address("${account}") "deposit_batch" Expression("ENTIRE_WORKTOP");
